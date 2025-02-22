@@ -38,7 +38,7 @@ Naïve Bayes es un modelo probabilístico basado en el Teorema de Bayes, asumien
 - Maneja bien datos de alta dimensionalidad, como los textos representados mediante TF-IDF.
 - Requiere pocos datos para entrenar y generaliza bien incluso con conjuntos de datos relativamente pequeños.
 
-## 3. Árbol de Decisión
+## 3. Decision Tree
 Los árboles de decisión construyen un modelo de clasificación dividiendo los datos en función de las características más relevantes. Se incluyó en la evaluación porque:
 - Permite interpretar fácilmente las decisiones del modelo, proporcionando reglas claras para la clasificación.
 - No requiere preprocesamiento extenso, como la normalización de datos.
