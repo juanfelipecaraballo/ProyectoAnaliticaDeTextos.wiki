@@ -17,6 +17,7 @@ A partir de las diferentes métricas de calidad:
 
 ### Preparación de los datos
 
+La columna ID se elimino ya que no aportaba ningun tipo de información.
 ### Transformaciones realizadas
 
 La aplicación de stemming y n-grams en este proyecto fue fundamental para mejorar la representación y comprensión del texto en la clasificación de noticias falsas. El stemming permitió reducir las palabras a su raíz, ayudando a agrupar términos con significados similares y reduciendo la dimensionalidad del modelo sin perder información relevante. Por otro lado, el uso de n-grams (particularmente bigrams y trigrams) enriqueció la representación del texto al capturar relaciones y contextos entre palabras consecutivas, lo que resultó clave para identificar patrones específicos en el lenguaje de las noticias falsas. Estas técnicas mejoraron la capacidad de los modelos para reconocer estructuras lingüísticas características, aumentando su precisión en la clasificación.
