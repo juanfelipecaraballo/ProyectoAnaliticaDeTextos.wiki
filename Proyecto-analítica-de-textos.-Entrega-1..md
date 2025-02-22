@@ -2,9 +2,7 @@
 
 ## Sección 2: Entendimiento y preparación de los datos (a nivel de código y análisis).
 
-### Entendimiento de los datos
-
-A partir de las diferentes métricas de calidad:
+### Entendimiento de los datos a partir de las diferentes métricas de calidad
 
 * Completitud: Existen 16 registros nulos para Título.
 
@@ -14,6 +12,18 @@ A partir de las diferentes métricas de calidad:
 > Solución: Eliminar los registros repetidos.
 * Consistencia: No se presentan problemas de consistencia.
 * Validez: No se presentan problemas de validez.
+
+### Entendimiento de los datos a partir de visualizaciones
+<img src="https://github.com/user-attachments/assets/f04b20ff-69c2-430a-8a3b-86b2ddf334f8" width="500">
+
+Aunque el balance de los datos no es un balance perfecto, tampoco es un desbalance extremo.
+
+<img src="https://github.com/user-attachments/assets/9abb3c54-87c9-4c4b-8afb-96ee1e5b3abe" width="500">
+
+
+<img src="https://github.com/user-attachments/assets/02ff5e3e-a12c-421e-862c-ead39691f4f9" width="500">
+
+Se trato de buscar una relación entre la longitud de los títulos y las descripciones y la veracidad de una noticia, pero al final no se encontro. 
 
 ### Preparación de los datos
 
