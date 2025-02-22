@@ -44,6 +44,12 @@ utilizados y cómo aportan en la consecución de los objetivos del negocio.
 A continuación se encuentran los resultados de las métricas de calidad de los tres modelos implementados: 
 
 
+b. Incluir el análisis de las palabras seleccionadas para identificar las noticias falsas y una justificación de por qué esa información es útil para la organización. 
+
+c. Entregar los datos de prueba compartidos, en el mismo formato, con una columna adicional que contiene la etiqueta asignada por el modelo que seleccionaron.
+
+d. Video.
+
 
 
 
