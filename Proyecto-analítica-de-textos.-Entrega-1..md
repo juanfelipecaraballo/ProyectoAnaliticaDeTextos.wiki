@@ -40,6 +40,14 @@ El análisis de métricas de rendimiento permitirá seleccionar el modelo más a
 | Naïve Bayes   | 0.865990 | 0.890286  | 0.865990 | 0.860275 |
 | Decision Tree | 0.856632 | 0.882984  | 0.856632 | 0.850005 |
 
+## Asignación de modelos
+
+| Modelo           | Descripción                         |
+|-----------------|-----------------------------------|
+| KNN             | Juan Felipe Caraballo |
+| Naïve Bayes     | Sergio Franco |
+| Decision Tree   | Juan Felipe Caraballo |
+
 ## Sección 4: Resultados.
 
 a. Descripción de los resultados obtenidos, que permita a la organización comprenderlos, haciendo énfasis en el análisis de las métricas de calidad arrojadas por los modelos
