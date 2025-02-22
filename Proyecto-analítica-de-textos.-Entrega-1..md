@@ -4,6 +4,47 @@
 
 ## Sección 3: Modelado y evaluación.
 
+Para abordar el problema de clasificación de noticias falsas, se eligieron tres algoritmos de aprendizaje supervisado: **K-Nearest Neighbors (KNN), Naïve Bayes y Árboles de Decisión**. La elección de estos modelos se fundamenta en su capacidad para manejar datos textuales y su efectividad en tareas de clasificación.
+
+## 1. K-Nearest Neighbors (KNN)
+KNN es un algoritmo basado en instancias que clasifica los datos comparando la similitud con sus vecinos más cercanos. Se eligió porque:
+- Es un método simple y efectivo para problemas de clasificación.
+- Puede capturar relaciones en los datos basadas en similitudes entre documentos de texto representados en un espacio vectorial.
+
+Sin embargo, su principal limitación es que puede volverse computacionalmente costoso con grandes volúmenes de datos y su rendimiento depende del número de vecinos seleccionados.
+
+## 2. Naïve Bayes
+Naïve Bayes es un modelo probabilístico basado en el Teorema de Bayes, asumiendo independencia condicional entre las características. Se seleccionó porque:
+- Maneja bien datos de alta dimensionalidad, como los textos representados mediante TF-IDF.
+- Requiere pocos datos para entrenar y generaliza bien incluso con conjuntos de datos relativamente pequeños.
+
+## 3. Árbol de Decisión
+Los árboles de decisión construyen un modelo de clasificación dividiendo los datos en función de las características más relevantes. Se incluyó en la evaluación porque:
+- Permite interpretar fácilmente las decisiones del modelo, proporcionando reglas claras para la clasificación.
+- No requiere preprocesamiento extenso, como la normalización de datos.
+- Es capaz de capturar relaciones no lineales entre las características del texto.
+
+No obstante, puede ser propenso al sobreajuste si no se establecen restricciones en su profundidad.
+
+## Métricas de rendimiento
+El análisis de métricas de rendimiento permitirá seleccionar el modelo más adecuado para esta tarea en función de su precisión, recall y capacidad de generalización. 
+
+
+| Modelo         | Accuracy  | Precision | Recall   | F1-Score |
+|---------------|----------|-----------|----------|----------|
+| KNN           | 0.856247 | 0.856216  | 0.856247 | 0.856231 |
+| Naïve Bayes   | 0.865990 | 0.890286  | 0.865990 | 0.860275 |
+| Decision Tree | 0.856632 | 0.882984  | 0.856632 | 0.850005 |
+
 ## Sección 4: Resultados.
+
+a. Descripción de los resultados obtenidos, que permita a la organización comprenderlos, haciendo énfasis en el análisis de las métricas de calidad arrojadas por los modelos
+utilizados y cómo aportan en la consecución de los objetivos del negocio. 
+
+A continuación se encuentran los resultados de las métricas de calidad de los tres modelos implementados: 
+
+
+
+
 
 ## Sección 5: Trabajo en equipo.
