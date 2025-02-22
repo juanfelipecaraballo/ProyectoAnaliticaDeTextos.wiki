@@ -2,6 +2,10 @@
 
 ## Sección 2: Entendimiento y preparación de los datos (a nivel de código y análisis).
 
+### Transformaciones realizadas
+
+La aplicación de stemming y n-grams en este proyecto fue fundamental para mejorar la representación y comprensión del texto en la clasificación de noticias falsas. El stemming permitió reducir las palabras a su raíz, ayudando a agrupar términos con significados similares y reduciendo la dimensionalidad del modelo sin perder información relevante. Por otro lado, el uso de n-grams (particularmente bigrams y trigrams) enriqueció la representación del texto al capturar relaciones y contextos entre palabras consecutivas, lo que resultó clave para identificar patrones específicos en el lenguaje de las noticias falsas. Estas técnicas mejoraron la capacidad de los modelos para reconocer estructuras lingüísticas características, aumentando su precisión en la clasificación.
+
 ## Sección 3: Modelado y evaluación.
 
 Para abordar el problema de clasificación de noticias falsas, se eligieron tres algoritmos de aprendizaje supervisado: **K-Nearest Neighbors (KNN), Naïve Bayes y Árboles de Decisión**. La elección de estos modelos se fundamenta en su capacidad para manejar datos textuales y su efectividad en tareas de clasificación.
