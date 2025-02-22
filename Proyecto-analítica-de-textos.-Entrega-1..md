@@ -2,6 +2,21 @@
 
 ## Sección 2: Entendimiento y preparación de los datos (a nivel de código y análisis).
 
+### Entendimiento de los datos
+
+A partir de las diferentes métricas de calidad:
+
+* Completitud: Existen 16 registros nulos para Título.
+
+> Solución: Realizar una imputación usando como reemplazo la primera frase de la descripción.
+* Unicidad: Se encontraron 445 registros duplicados.
+
+> Solución: Eliminar los registros repetidos.
+* Consistencia: No se presentan problemas de consistencia.
+* Validez: No se presentan problemas de validez.
+
+### Preparación de los datos
+
 ### Transformaciones realizadas
 
 La aplicación de stemming y n-grams en este proyecto fue fundamental para mejorar la representación y comprensión del texto en la clasificación de noticias falsas. El stemming permitió reducir las palabras a su raíz, ayudando a agrupar términos con significados similares y reduciendo la dimensionalidad del modelo sin perder información relevante. Por otro lado, el uso de n-grams (particularmente bigrams y trigrams) enriqueció la representación del texto al capturar relaciones y contextos entre palabras consecutivas, lo que resultó clave para identificar patrones específicos en el lenguaje de las noticias falsas. Estas técnicas mejoraron la capacidad de los modelos para reconocer estructuras lingüísticas características, aumentando su precisión en la clasificación.
