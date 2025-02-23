@@ -89,6 +89,10 @@ c. Entregar los datos de prueba compartidos, en el mismo formato, con una column
 d. Video.
 
 
+https://github.com/user-attachments/assets/a5e6c9b6-bd65-4c42-b41b-9ee4f5232b17
+
+
+
 
 
 ## Sección 5: Trabajo en equipo.
