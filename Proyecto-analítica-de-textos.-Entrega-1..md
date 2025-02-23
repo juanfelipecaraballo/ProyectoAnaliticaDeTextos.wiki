@@ -1,5 +1,7 @@
 [Código sin bono](https://github.com/juanfelipecaraballo/ProyectoAnaliticaDeTextos/blob/main/notebook.ipynb)
 
+[Código con bono](https://github.com/juanfelipecaraballo/ProyectoAnaliticaDeTextos/tree/main/modelos_con_analisis_sentimiento)
+
 ## Sección 1: Documentación del proceso de aprendizaje automático. 
 
 ![Xnip2025-02-22_19-29-02](https://github.com/user-attachments/assets/5dbb75ff-4f04-4d61-9ac1-558659a843df)
