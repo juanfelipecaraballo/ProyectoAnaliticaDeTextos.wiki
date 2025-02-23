@@ -109,3 +109,14 @@ https://github.com/user-attachments/assets/a5e6c9b6-bd65-4c42-b41b-9ee4f5232b17
 
 
 ## Sección 5: Trabajo en equipo.
+
+## Repartición de puntos 
+Juan Felipe Caraballo 50
+
+Sergio Franco 50
+
+| Cargo               | Descripción |
+|---------------------|-------------|
+| **Líder de proyecto**  |  Sergio Franco|
+| **Líder de datos**     | Juan Felipe Caraballo  |
+| **Líder de analítica** |  Sergio Franco|
