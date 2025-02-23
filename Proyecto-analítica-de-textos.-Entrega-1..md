@@ -82,7 +82,16 @@ utilizados y cómo aportan en la consecución de los objetivos del negocio.
 A continuación se encuentran los resultados de las métricas de calidad de los tres modelos implementados: 
 
 
+| Modelo         | Accuracy  | Precision | Recall   | F1-Score |
+|---------------|----------|-----------|----------|----------|
+| KNN           | 0.856247 | 0.856216  | 0.856247 | 0.856231 |
+| Naïve Bayes   | 0.865990 | 0.890286  | 0.865990 | 0.860275 |
+| Decision Tree | 0.856632 | 0.882984  | 0.856632 | 0.850005 |
+
+
 b. Incluir el análisis de las palabras seleccionadas para identificar las noticias falsas y una justificación de por qué esa información es útil para la organización. 
+![image](https://github.com/user-attachments/assets/3fb07255-4afd-4928-a5ee-9fa897cf7193)
+
 
 c. Entregar los datos de prueba compartidos, en el mismo formato, con una columna adicional que contiene la etiqueta asignada por el modelo que seleccionaron.
 
