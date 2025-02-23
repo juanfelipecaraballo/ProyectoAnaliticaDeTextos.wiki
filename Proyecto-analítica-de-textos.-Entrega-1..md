@@ -86,6 +86,8 @@ b. Incluir el análisis de las palabras seleccionadas para identificar las notic
 
 c. Entregar los datos de prueba compartidos, en el mismo formato, con una columna adicional que contiene la etiqueta asignada por el modelo que seleccionaron.
 
+[Datos con prediccion:](https://github.com/juanfelipecaraballo/ProyectoAnaliticaDeTextos/blob/main/test_con_predicciones.csv)
+
 d. Video.
 
 
