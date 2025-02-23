@@ -90,10 +90,13 @@ A continuación se encuentran los resultados de las métricas de calidad de los 
 | Naïve Bayes   | 0.865990 | 0.890286  | 0.865990 | 0.860275 |
 | Decision Tree | 0.856632 | 0.882984  | 0.856632 | 0.850005 |
 
+Nuestra recomendación es usar el algoritmo de Naive Bayes dado que contribuye directamente a los objetivos del negocio porque al tener un recall más alto permitira detectar una mayor cantidad de noticias falsas.
+
 
 b. Incluir el análisis de las palabras seleccionadas para identificar las noticias falsas y una justificación de por qué esa información es útil para la organización. 
 ![image](https://github.com/user-attachments/assets/3fb07255-4afd-4928-a5ee-9fa897cf7193)
 
+Las palabras más frecuentes en noticias falsas son palabras relacionadas con el contexto político español. Para la organización es útil esta información para identificar más facilmente una noticia falsa y los patrones de uso de palabras que siguen las noticias falsas en el contexto político.
 
 c. Entregar los datos de prueba compartidos, en el mismo formato, con una columna adicional que contiene la etiqueta asignada por el modelo que seleccionaron.
 
