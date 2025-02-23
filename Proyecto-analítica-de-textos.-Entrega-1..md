@@ -1,5 +1,7 @@
 ## Sección 1: Documentación del proceso de aprendizaje automático. 
 
+![Xnip2025-02-22_19-29-02](https://github.com/user-attachments/assets/5dbb75ff-4f04-4d61-9ac1-558659a843df)
+
 ## Sección 2: Entendimiento y preparación de los datos (a nivel de código y análisis).
 
 ### Entendimiento de los datos a partir de las diferentes métricas de calidad
