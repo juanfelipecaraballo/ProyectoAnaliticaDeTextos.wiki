@@ -98,5 +98,22 @@ _________________________________
 ## Resuelva las siguientes preguntas con respecto a la aplicación a desplegar:
 
 *  ###  ¿Qué recursos informáticos requiere para entrenar, ejecutar, persistir el modelo analítico y desplegar la aplicación? 
+
+R/
+
+* Acceso a internet
+* Servicio de hosting para los repositorios de backend y frontend.
+* Diseñar una estrategia de recopilación de noticias, por ejemplo, usar web scrapping.
+* Hardware propio o en la nube con la capacidad de almacenamiento para guardar tanto los datos recopilados para entrenar como los resultados.
+
 * ### ¿Cómo se integrará la aplicación construida a la organización, estará conectada con algún proceso del negocio o cómo se pondrá a disposición del usuario final? 
+
+R/ 
+
+Nuestro cliente ideal es el Ministerio de Tecnologías de la Información y las Comunicaciones de Colombia y nuestro usuario son los ciudadanos colombianos que pasan tiempo leyendo noticias en redes sociales. En consecuencia, el modelo sera una herramienta de acceso público en internet mediante una plataforma web. 
+
 * ###  ¿Qué riesgos tiene para el usuario final usar la aplicación construida?
+R/ 
+
+Aunque el modelo da una clasificación entre falsa o verdadera para una noticia, es importante recordar que los modelos se entrenan con información del mundo real, y es pertinente tener presente que el mundo real contiene ciertos sesgos y demás fenomenos a los cuales son sensibles los medios de comunicación y por ende los datos de entrenamiento del modelo. Es necesario no perder el criterio personal.
+
