@@ -123,3 +123,18 @@ R/
 
 Aunque el modelo da una clasificación entre falsa o verdadera para una noticia, es importante recordar que los modelos se entrenan con información del mundo real, y es pertinente tener presente que el mundo real contiene ciertos sesgos y demás fenomenos a los cuales son sensibles los medios de comunicación y por ende los datos de entrenamiento del modelo. Es necesario no perder el criterio personal.
 
+
+
+## Trabajo en equipo.
+
+## Repartición de puntos 
+Juan Felipe Caraballo 50
+
+Sergio Franco 50
+
+## Cargos
+| Cargo               | Descripción |
+|---------------------|-------------|
+| **Líder de proyecto**  |  Sergio Franco|
+| **Líder de datos**     | Juan Felipe Caraballo  |
+| **Líder de analítica** |  Sergio Franco|
