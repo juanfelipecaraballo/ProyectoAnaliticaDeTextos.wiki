@@ -86,6 +86,13 @@ Fine Tuning es una técnica de aprendizaje automático que consiste en tomar un 
 
 ________________________
 
+Para el caso de nuestro clasificador de noticias falsas consideramos que la opción que mejor se ajusta es Full retraining principalmente por dos razones:
+
+* Las noticias falsas cambian constantemente. Los creadores de desinformación adaptan sus estrategias, utilizan nuevas palabras clave, cambian los estilos de escritura y explotan nuevos temas de actualidad. Esto significa que un modelo entrenado con datos antiguos rápidamente se vuelve obsoleto.
+
+* Los temas de las noticias falsas varían según los eventos actuales, las tendencias sociales y los cambios políticos. Un modelo que no se actualiza regularmente puede no detectar nuevas formas de desinformación.
+_________________________________
+
 ## Descripción del usuario/rol de la organización que va a utilizar la aplicación, la conexión entre esa aplicación y el proceso de negocio que va a apoyar (si aplica), y la importancia que tiene para ese rol la existencia de esta aplicación. 
 
 ## Resuelva las siguientes preguntas con respecto a la aplicación a desplegar:
