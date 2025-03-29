@@ -22,6 +22,14 @@ Blending ensemble es una técnica de aprendizaje automático que combina las pre
 * **Robustez:** El modelo final es menos sensible a los valores atípicos y al ruido en los datos.
 * **Flexibilidad:** Se pueden combinar modelos de diferentes tipos y arquitecturas.
 
+**Desventajas:**
+
+* **Complejidad:** El "Blending ensemble" puede ser más complejo de implementar y ajustar que los modelos individuales.
+* **Sobreajuste:** Si no se tiene cuidado, el meta-modelo puede sobreajustarse a los datos de validación.
+* **Interpretabilidad:** El modelo final puede ser más difícil de interpretar que los modelos individuales.
+
+---------------------------------------------
+
 ### Full retraining
 
 Full Retraining se refiere al proceso de volver a entrenar un modelo de aprendizaje automático desde cero, utilizando un conjunto de datos actualizado o modificado. Esto implica descartar el modelo previamente entrenado y comenzar el proceso de entrenamiento nuevamente, desde la inicialización de los parámetros hasta la convergencia del modelo.
@@ -35,6 +43,48 @@ El reentrenamiento completo suele ser necesario en las siguientes situaciones:
 * **Degradación del rendimiento del modelo:** Con el tiempo, el rendimiento de un modelo puede disminuir debido a la deriva de los datos o a otros factores. El reentrenamiento completo puede restaurar el rendimiento óptimo del modelo.
 * **Actualizaciones del algoritmo o la arquitectura:** Cuando se realizan actualizaciones significativas en el algoritmo o la arquitectura del modelo, es necesario reentrenarlo para aprovechar las mejoras.
 
+**Ventajas:**
+
+* **Adaptación completa a los nuevos datos:** El modelo se ajusta de manera óptima a la distribución y características de los datos más recientes.
+* **Mayor precisión potencial:** Al aprovechar todos los datos disponibles, el modelo puede alcanzar una mayor precisión.
+* **Eliminación de sesgos obsoletos:** El reentrenamiento completo puede ayudar a eliminar sesgos que se hayan introducido en el modelo original debido a datos obsoletos.
+
+
+**Desventajas:**
+
+* **Costo computacional elevado:** El reentrenamiento completo puede requerir una gran cantidad de tiempo y recursos computacionales, especialmente para modelos grandes y conjuntos de datos extensos.
+* **Tiempo de inactividad del modelo:** Durante el proceso de reentrenamiento, el modelo existente puede no estar disponible para realizar predicciones.
+* **Riesgo de sobreajuste:** Si no se toman las precauciones adecuadas, el reentrenamiento completo puede llevar a un sobreajuste a los datos de entrenamiento más recientes.
+
+
+
+-------------------------------------------
+
+### Fine tunning:
+
+Fine Tuning es una técnica de aprendizaje automático que consiste en tomar un modelo pre-entrenado y adaptarlo a una tarea específica modificando ligeramente sus parámetros. En lugar de entrenar un modelo desde cero, se aprovecha el conocimiento ya adquirido por un modelo pre-existente y se ajusta para que funcione bien en un nuevo conjunto de datos o una tarea relacionada.
+
+**¿Cómo funciona?**
+
+* **Modelo pre-entrenado:** Se selecciona un modelo que ha sido previamente entrenado en un conjunto de datos grande y diverso (por ejemplo, ImageNet para tareas de visión por computadora, o un modelo de lenguaje grande para tareas de procesamiento de lenguaje natural).
+* **Modificación de la arquitectura:** A menudo, se modifica la capa de salida del modelo pre-entrenado para que coincida con el número de clases o la estructura de la tarea específica.
+* **Congelación de capas:** Algunas de las capas inferiores del modelo pre-entrenado se "congelan" para evitar que sus pesos se modifiquen durante el entrenamiento. Esto se debe a que estas capas suelen capturar características generales que son útiles para una variedad de tareas.
+* **Entrenamiento en el nuevo conjunto de datos:** El modelo modificado se entrena en el nuevo conjunto de datos, ajustando los pesos de las capas no congeladas para que se adapte a la tarea específica.
+
+**Ventajas:**
+
+* **Menor necesidad de datos:** El "Fine Tuning" requiere menos datos de entrenamiento que el entrenamiento desde cero, ya que el modelo ya ha aprendido características generales de los datos pre-entrenados.
+* **Menor tiempo de entrenamiento:** El entrenamiento del modelo es más rápido, ya que solo se ajustan los pesos de algunas capas.
+* **Mayor rendimiento:** El "Fine Tuning" a menudo conduce a un mejor rendimiento, especialmente cuando el nuevo conjunto de datos es pequeño o similar al conjunto de datos pre-entrenado.
+* **Aprovechamiento de conocimiento previo:** Se toma ventaja de modelos que han sido entrenados con grandes cantidades de información, ahorrando tiempo y mejorando la precisión.
+
+**Desventajas:**
+
+* **Riesgo de sobreajuste:** Si el nuevo conjunto de datos es demasiado pequeño o muy diferente del conjunto de datos pre-entrenado, el modelo puede sobreajustarse.
+* **Dependencia del modelo pre-entrenado:** El rendimiento del "Fine Tuning" depende de la calidad y relevancia del modelo pre-entrenado.
+* **Complejidad en la selección de capas a congelar:** Es necesario experimentar para determinar qué capas deben congelarse y cuáles deben ajustarse.
+
+________________________
 
 ## Descripción del usuario/rol de la organización que va a utilizar la aplicación, la conexión entre esa aplicación y el proceso de negocio que va a apoyar (si aplica), y la importancia que tiene para ese rol la existencia de esta aplicación. 
 
