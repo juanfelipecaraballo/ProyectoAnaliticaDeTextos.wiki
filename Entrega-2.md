@@ -95,6 +95,12 @@ _________________________________
 
 ## Descripción del usuario/rol de la organización que va a utilizar la aplicación, la conexión entre esa aplicación y el proceso de negocio que va a apoyar (si aplica), y la importancia que tiene para ese rol la existencia de esta aplicación. 
 
+El Ministerio de Tecnologías de la Información y las Comunicaciones de Colombia se propuso ayudar a los colombianos a saber si una noticia que ven en redes sociales es real o falsa.
+
+La solución a el problema del MinTic es nuestra aplicación, donde a través de una pagina web los ciudadanos pueden revisar si una noticia es verdadera. 
+
+________________________________
+
 ## Resuelva las siguientes preguntas con respecto a la aplicación a desplegar:
 
 *  ###  ¿Qué recursos informáticos requiere para entrenar, ejecutar, persistir el modelo analítico y desplegar la aplicación? 
