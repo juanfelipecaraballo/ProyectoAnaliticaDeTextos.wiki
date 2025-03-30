@@ -1,3 +1,5 @@
+## [Código etapa 2](https://github.com/juanfelipecaraballo/ProyectoAnaliticaDeTextos/tree/main/etapa-2)
+
 ## Proceso de re-entrenamiento
 
 Para realizar un proceso de reentremaniento de un modelo existen diferentes técnicas. A continuación daremos una breve explicación acerca de las técnicas Blending ensemble, Full retraining y Fine tuning: 
