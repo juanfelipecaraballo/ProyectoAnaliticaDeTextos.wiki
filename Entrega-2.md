@@ -136,5 +136,6 @@ Sergio Franco 50
 | Cargo               | Descripción |
 |---------------------|-------------|
 | **Líder de proyecto**  |  Sergio Franco|
-| **Líder de datos**     | Juan Felipe Caraballo  |
-| **Líder de analítica** |  Sergio Franco|
+| **Ingeniero de datos**     | Juan Felipe Caraballo  |
+| **Ingeniero de software responsable del diseño de la aplicación y resultados** |  Sergio Franco |
+| **Ingeniero de software responsable de desarrollar la aplicación final** | Juan Felipe Caraballo | 
